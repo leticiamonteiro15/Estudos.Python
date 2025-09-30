@@ -1,0 +1,7 @@
+nome= 'Letícia'
+cores= {'limpa': '\033[m ', 
+        'azul':'\033[1;34m' , 
+        'amarelo':'\033[1:33m' ,
+        'vermelho':'\033[1;31m', 
+        'verde': '\033[1:32m' }
+print('Oi! Prazer em conhecer você, {}{}{}'.format(cores['azul'], nome, cores['limpa']))

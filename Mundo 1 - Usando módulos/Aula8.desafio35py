@@ -1,0 +1,11 @@
+#Desenvolva um programa que leia o comprimento de  três rertas e diga ao usuário se elas podem ou não formar um triângulo.
+
+lado1= int(input('Qual a medida do 1º lado? '))
+lado2= int(input('Qual a medida do 2º lado?'))
+lado3=int(input('Qual a medida do 3º lado? '))
+
+if (lado1 + lado2 > lado3 ) and (lado2+lado3> lado1) and (lado3+lado1>lado2):
+    print('É possivel formar um triangulo')
+
+else:
+    print('Não é possível formar um triangulo')
